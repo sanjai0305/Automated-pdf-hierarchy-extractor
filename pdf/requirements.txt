@@ -1,0 +1,11 @@
+pdfplumber
+pytesseract
+Pillow
+scikit-learn
+numpy
+joblib
+matplotlib
+python-dotenv
+
+
+pip install pytesseract ,Pillow,scikit-learn,numpy,joblib,matplotlib,python-dotenv
